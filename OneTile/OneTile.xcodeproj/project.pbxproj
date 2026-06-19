@@ -3,18 +3,18 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 90;
+	objectVersion = 77;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		1765CCBF80C9D60DCA93EC4C /* Pods_OneTile.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 21D0A2D8170DBB7C14D7DE75 /* Pods_OneTile.framework */; };
+		5BC3B8D8737752EA7525E4C9 /* Pods_OneTile.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 63095EC24F24E7679F8EC91F /* Pods_OneTile.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		21D0A2D8170DBB7C14D7DE75 /* Pods_OneTile.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_OneTile.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		63095EC24F24E7679F8EC91F /* Pods_OneTile.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_OneTile.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		AA0000000000000000000001 /* OneTile.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = OneTile.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		BBDB6535051C765F2B773B19 /* Pods-OneTile.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-OneTile.debug.xcconfig"; path = "Target Support Files/Pods-OneTile/Pods-OneTile.debug.xcconfig"; sourceTree = "<group>"; };
-		EEC001D6C8A4807EC3E3500A /* Pods-OneTile.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-OneTile.release.xcconfig"; path = "Target Support Files/Pods-OneTile/Pods-OneTile.release.xcconfig"; sourceTree = "<group>"; };
+		DE3B7289B405AA05E448A01E /* Pods-OneTile.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-OneTile.release.xcconfig"; path = "Target Support Files/Pods-OneTile/Pods-OneTile.release.xcconfig"; sourceTree = "<group>"; };
+		ECCCCF78CCE0450DAFAC5023 /* Pods-OneTile.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-OneTile.debug.xcconfig"; path = "Target Support Files/Pods-OneTile/Pods-OneTile.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -41,19 +41,23 @@
 /* Begin PBXFrameworksBuildPhase section */
 		AA0000000000000000000020 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
 			files = (
-				1765CCBF80C9D60DCA93EC4C /* Pods_OneTile.framework in Frameworks */,
+				5BC3B8D8737752EA7525E4C9 /* Pods_OneTile.framework in Frameworks */,
 			);
+			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		362ACB753EADF65B3C0281A3 /* Frameworks */ = {
+		7D9C5233B453E8375C1A6183 /* Pods */ = {
 			isa = PBXGroup;
 			children = (
-				21D0A2D8170DBB7C14D7DE75 /* Pods_OneTile.framework */,
+				ECCCCF78CCE0450DAFAC5023 /* Pods-OneTile.debug.xcconfig */,
+				DE3B7289B405AA05E448A01E /* Pods-OneTile.release.xcconfig */,
 			);
-			name = Frameworks;
+			name = Pods;
+			path = Pods;
 			sourceTree = "<group>";
 		};
 		AA0000000000000000000030 = {
@@ -61,8 +65,8 @@
 			children = (
 				AA0000000000000000000010 /* OneTile */,
 				AA0000000000000000000031 /* Products */,
-				E879BCAD5CDCB4D69E918B4B /* Pods */,
-				362ACB753EADF65B3C0281A3 /* Frameworks */,
+				7D9C5233B453E8375C1A6183 /* Pods */,
+				F15BB1CE47F92FB70F110155 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -74,13 +78,12 @@
 			name = Products;
 			sourceTree = "<group>";
 		};
-		E879BCAD5CDCB4D69E918B4B /* Pods */ = {
+		F15BB1CE47F92FB70F110155 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				BBDB6535051C765F2B773B19 /* Pods-OneTile.debug.xcconfig */,
-				EEC001D6C8A4807EC3E3500A /* Pods-OneTile.release.xcconfig */,
+				63095EC24F24E7679F8EC91F /* Pods_OneTile.framework */,
 			);
-			path = Pods;
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -90,14 +93,16 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = AA0000000000000000000050 /* Build configuration list for PBXNativeTarget "OneTile" */;
 			buildPhases = (
-				6D28ED20F60252F57584E3DD /* [CP] Check Pods Manifest.lock */,
+				A6D2E7A61F62F9299AD92654 /* [CP] Check Pods Manifest.lock */,
 				AA0000000000000000000041 /* Sources */,
 				AA0000000000000000000020 /* Frameworks */,
 				AA0000000000000000000042 /* Resources */,
-				C2870A7548B1208B7B909A6E /* [CP] Embed Pods Frameworks */,
-				EA6737A34815ACD87CDC6BA1 /* [CP] Copy Pods Resources */,
+				928C581A42698277B0BBF4D7 /* [CP] Embed Pods Frameworks */,
+				BB92982594E5F9C0C26C4EFF /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
+			);
+			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
 				AA0000000000000000000010 /* OneTile */,
@@ -130,7 +135,7 @@
 				Base,
 			);
 			mainGroup = AA0000000000000000000030;
-			preferredProjectObjectVersion = 90;
+			preferredProjectObjectVersion = 77;
 			productRefGroup = AA0000000000000000000031 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -143,38 +148,19 @@
 /* Begin PBXResourcesBuildPhase section */
 		AA0000000000000000000042 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
 			files = (
 			);
+			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		6D28ED20F60252F57584E3DD /* [CP] Check Pods Manifest.lock */ = {
+		928C581A42698277B0BBF4D7 /* [CP] Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
+			buildActionMask = 2147483647;
+			files = (
 			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-OneTile-checkManifestLockResult.txt",
-			);
-			shellPath = /bin/sh;
-			shellScript = (
-				"diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null",
-				"if [ $? != 0 ] ; then",
-				"    # print error to STDERR",
-				"    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2",
-				"    exit 1",
-				"fi",
-				"# This output is used by Xcode 'outputs' to avoid re-running this script phase.",
-				"echo \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"",
-				"",
-			);
-			showEnvVarsInLog = 0;
-		};
-		C2870A7548B1208B7B909A6E /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-OneTile/Pods-OneTile-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
@@ -182,15 +168,38 @@
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-OneTile/Pods-OneTile-frameworks-${CONFIGURATION}-output-files.xcfilelist",
 			);
+			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = (
-				"\"${PODS_ROOT}/Target Support Files/Pods-OneTile/Pods-OneTile-frameworks.sh\"",
-				"",
-			);
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-OneTile/Pods-OneTile-frameworks.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
-		EA6737A34815ACD87CDC6BA1 /* [CP] Copy Pods Resources */ = {
+		A6D2E7A61F62F9299AD92654 /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-OneTile-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		BB92982594E5F9C0C26C4EFF /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-OneTile/Pods-OneTile-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
@@ -198,11 +207,9 @@
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-OneTile/Pods-OneTile-resources-${CONFIGURATION}-output-files.xcfilelist",
 			);
+			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = (
-				"\"${PODS_ROOT}/Target Support Files/Pods-OneTile/Pods-OneTile-resources.sh\"",
-				"",
-			);
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-OneTile/Pods-OneTile-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -210,13 +217,15 @@
 /* Begin PBXSourcesBuildPhase section */
 		AA0000000000000000000041 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
 			files = (
 			);
+			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		AA0000000000000000000051 /* Debug configuration for PBXProject "OneTile" */ = {
+		AA0000000000000000000051 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -240,7 +249,7 @@
 			};
 			name = Debug;
 		};
-		AA0000000000000000000052 /* Release configuration for PBXProject "OneTile" */ = {
+		AA0000000000000000000052 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -257,10 +266,11 @@
 			};
 			name = Release;
 		};
-		AA0000000000000000000053 /* Debug configuration for PBXNativeTarget "OneTile" */ = {
+		AA0000000000000000000053 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = BBDB6535051C765F2B773B19 /* Pods-OneTile.debug.xcconfig */;
+			baseConfigurationReference = ECCCCF78CCE0450DAFAC5023 /* Pods-OneTile.debug.xcconfig */;
 			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS = NO;
 				CODE_SIGNING_ALLOWED = NO;
 				CODE_SIGNING_REQUIRED = NO;
@@ -288,10 +298,11 @@
 			};
 			name = Debug;
 		};
-		AA0000000000000000000054 /* Release configuration for PBXNativeTarget "OneTile" */ = {
+		AA0000000000000000000054 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = EEC001D6C8A4807EC3E3500A /* Pods-OneTile.release.xcconfig */;
+			baseConfigurationReference = DE3B7289B405AA05E448A01E /* Pods-OneTile.release.xcconfig */;
 			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GENERATE_ASSET_SYMBOLS = NO;
 				CODE_SIGNING_ALLOWED = NO;
 				CODE_SIGNING_REQUIRED = NO;
@@ -325,17 +336,19 @@
 		AA0000000000000000000050 /* Build configuration list for PBXNativeTarget "OneTile" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				AA0000000000000000000053 /* Debug configuration for PBXNativeTarget "OneTile" */,
-				AA0000000000000000000054 /* Release configuration for PBXNativeTarget "OneTile" */,
+				AA0000000000000000000053 /* Debug */,
+				AA0000000000000000000054 /* Release */,
 			);
+			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 		AA0000000000000000000061 /* Build configuration list for PBXProject "OneTile" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				AA0000000000000000000051 /* Debug configuration for PBXProject "OneTile" */,
-				AA0000000000000000000052 /* Release configuration for PBXProject "OneTile" */,
+				AA0000000000000000000051 /* Debug */,
+				AA0000000000000000000052 /* Release */,
 			);
+			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
